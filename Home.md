@@ -1,0 +1,48 @@
+Welcome to the polybazaar wiki!
+
+# Code Review Process
+
+Team checklist for reviewing a pull request in PolyBazaar, whether written by a teammate or an AI agent
+
+Read the whole diff and the surrounding code, then review against AGENTS.md and these points. Report each as OK or ISSUE, and do not approve what you cannot review.
+
+- Scope: the PR does one task; unrelated changes are split out.
+- Tests: new behavior has tests that assert behavior (not just that code runs), including edge cases and failures; CI is green.
+- Architecture: MVVM holds; ViewModels do not import Firebase or repository implementations.
+- Offline: the feature still works, or degrades cleanly, without a connection.
+- Security: no secrets or `google-services.json`; Firestore/Storage rules cover new data.
+- Clarity: names and commit messages explain the change; no dead code or over-engineering.
+- AI acknowledgement: files an agent wrote carry the header note, commits have `Co-Authored-By`, and the PR names the agent.
+
+Open a PolyBazaar pull request with the team's conventions, as a draft, with a filled-in description
+
+1. Check `git status` and read the full diff against `main`. Stop if unrelated changes are mixed in.
+2. Run `./gradlew ktfmtCheck` and `./gradlew check`. Record what passed and what could not run.
+3. Check that no PR already exists for the branch: `gh pr list --head <branch>`.
+4. Open a **draft** PR with `gh pr create --draft`. The title is a Conventional Commit, such as `feat(listings): add item form`. Fill in `.github/pull_request_template.md`.
+5. Never claim a check passed unless it ran. Never force-push or merge.
+
+# Branching Naming Conventions
+
+## Commit & Pull Request
+Same as classic convention for commit 
+
+For PR Description : 
+* What : What changed. 
+* Why : The task or issue this solves (Closes #n). 
+* Validation : Checks you ran and their result, and any you could not run. 
+* AI use : Which agent or tool helped and what it did, or "None". 
+
+
+# Risks
+
+## Payments
+We want to try to use blockchain for payments, which will come later in the developpment.
+
+## Token Limits 
+Manage Google Services credit, agent tokens.
+
+## Reporting System 
+Using LLMs to analyse broken item, so the reporting system does not need human review.
+
+
