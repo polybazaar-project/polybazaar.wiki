@@ -1,5 +1,7 @@
 Welcome to the polybazaar wiki!
 
+# Figma 
+# Architecture diagram
 # Code Review Process
 
 Team checklist for reviewing a pull request in PolyBazaar, whether written by a teammate or an AI agent
