@@ -39,7 +39,7 @@ For PR Description :
 # Risks
 
 ## Payments
-We want to try to use blockchain for payments, which will come later in the developpment.
+We want to try to use blockchain for payments, which will come later in the developpment. Else we might use Stripe API.
 
 ## Token Limits 
 Manage Google Services credit, agent tokens.
