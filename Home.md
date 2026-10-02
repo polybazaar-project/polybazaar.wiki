@@ -48,7 +48,12 @@ Manage Google Services credit, agent tokens.
 Using LLMs to analyse broken item, so the reporting system does not need human review.
 
 # Planning
-Scrum Master and Product Owner planning : 
+##
+## Daily Meetings
+Monday 1pm
+Wednesday 3:30pm 
+
+## Scrum Master and Product Owner planning 
 
 | Sprint| Start Date | SM| PO|
 |-------|-----|------|------------|
