@@ -28,10 +28,17 @@ Open a PolyBazaar pull request with the team's conventions, as a draft, with a f
 4. Open a **draft** PR with `gh pr create --draft`. The title is a Conventional Commit, such as `feat(listings): add item form`. Fill in `.github/pull_request_template.md`.
 5. Never claim a check passed unless it ran. Never force-push or merge.
 
-# Branching Naming Conventions
+# Naming Conventions
+
+## Branches
+The structure is: lowercase category prefix (like `feature/` or `fix/`), followed by a short, hyphen-separated description.
 
 ## Commit & Pull Request
-Same as classic convention for commit 
+
+Both share the same naming conventions:
+
+lowercase **type** (like feat or fix), an **optional scope**, and a short imperative **description** of the change.
+(Example: feat(auth): add email login)
 
 For PR Description : 
 * What : What changed. 
