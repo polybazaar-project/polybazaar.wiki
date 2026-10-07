@@ -6,6 +6,9 @@ UI/UX mockups. User flows in the same column.
 [Figma Link](https://www.figma.com/design/SbnEWgpOde1uawQXm2cktu/Polybazaar?node-id=0-1&p=f&t=dkhILtLREpbsvQ0C-0)
 
 # Architecture diagram
+
+[Excalidraw Link](https://excalidraw.com/#json=Ddt0FY_Keu11I0AtTiybZ,lqPFjutfbqsLGid6BNSAnw)
+
 # Code Review Process
 
 Team checklist for reviewing a pull request in PolyBazaar, whether written by a teammate or an AI agent
