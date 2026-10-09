@@ -7,7 +7,7 @@ UI/UX mockups. User flows in the same column.
 
 # Architecture diagram
 
-[Excalidraw Link](https://excalidraw.com/#json=Ddt0FY_Keu11I0AtTiybZ,lqPFjutfbqsLGid6BNSAnw)
+[Excalidraw Link](https://excalidraw.com/#json=dVCMGPk9t2UdrszaIoJzU,pXbDXeGpJARlyCgLshbw7A)
 
 # Code Review Process
 
