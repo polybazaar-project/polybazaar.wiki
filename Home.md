@@ -5,12 +5,16 @@ Welcome to the polybazaar wiki!
 * [Architecture diagram](#architecture-diagram)
 * [Code Review Process](#code-review-process)
 * [Naming Conventions](#naming-conventions)
+* [Risks & Limitations](#risks-&-limitations)
 * [Planning](#planning)
 
 # Figma 
-UI/UX mockups. User flows in the same column.
-[Figma Prototype Link](https://www.figma.com/proto/SbnEWgpOde1uawQXm2cktu/Polybazaar?node-id=0-1&t=UFsAeA4nrK01HFIv-1)
-[Figma Link](https://www.figma.com/design/SbnEWgpOde1uawQXm2cktu/Polybazaar?node-id=0-1&p=f&t=dkhILtLREpbsvQ0C-0)
+
+Figma UI/UX mockups, with navigation.
+
+M1 [Figma Prototype Link](https://www.figma.com/proto/SbnEWgpOde1uawQXm2cktu/Polybazaar?node-id=0-1&t=UFsAeA4nrK01HFIv-1)
+
+M1 [Figma Link](https://www.figma.com/design/n2uYvGwZPH1DcGlWzU0j0U/M1?m=auto&t=U1ElBwWrih9IaiAg-6)
 
 # Architecture diagram
 <img width="1522" height="775" alt="image" src="https://github.com/user-attachments/assets/4d059022-fa3a-4a7f-a655-12861f336057" />
@@ -58,7 +62,7 @@ For PR Description :
 * AI use : Which agent or tool helped and what it did, or "None". 
 
 
-# Risks
+# Risks & Limitations
 
 ## Payments
 We want to try to use blockchain for payments, which will come later in the developpment. Else we might use Stripe API.
