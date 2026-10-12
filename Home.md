@@ -3,6 +3,9 @@ Welcome to the polybazaar wiki!
 # Table Of Content
 * [Figma](#figma)
 * [Architecture diagram](#architecture-diagram)
+* [Code Review Process](#code-review-process)
+* [Naming Conventions](#naming-conventions)
+* [Planning](#planning)
 
 # Figma 
 UI/UX mockups. User flows in the same column.
@@ -10,8 +13,9 @@ UI/UX mockups. User flows in the same column.
 [Figma Link](https://www.figma.com/design/SbnEWgpOde1uawQXm2cktu/Polybazaar?node-id=0-1&p=f&t=dkhILtLREpbsvQ0C-0)
 
 # Architecture diagram
+<img width="1522" height="775" alt="image" src="https://github.com/user-attachments/assets/4d059022-fa3a-4a7f-a655-12861f336057" />
 
-[Excalidraw Link](https://excalidraw.com/#json=LRkEUEtiIrestHG_9wN-p,5LOIfBv5C6IkGZEU-9NhMg)
+Check the [Excalidraw Link](https://excalidraw.com/#json=LRkEUEtiIrestHG_9wN-p,5LOIfBv5C6IkGZEU-9NhMg) for clearer view
 
 # Code Review Process
 
