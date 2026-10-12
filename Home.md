@@ -1,5 +1,9 @@
 Welcome to the polybazaar wiki!
 
+# Table Of Content
+* [Figma](#figma)
+* [Architecture diagram](#architecture-diagram)
+
 # Figma 
 UI/UX mockups. User flows in the same column.
 [Figma Prototype Link](https://www.figma.com/proto/SbnEWgpOde1uawQXm2cktu/Polybazaar?node-id=0-1&t=UFsAeA4nrK01HFIv-1)
