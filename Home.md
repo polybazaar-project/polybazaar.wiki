@@ -2,7 +2,7 @@ Welcome to the polybazaar wiki!
 
 # Figma 
 UI/UX mockups. User flows in the same column.
-
+[Figma Prototype Link](https://www.figma.com/proto/SbnEWgpOde1uawQXm2cktu/Polybazaar?node-id=0-1&t=UFsAeA4nrK01HFIv-1)
 [Figma Link](https://www.figma.com/design/SbnEWgpOde1uawQXm2cktu/Polybazaar?node-id=0-1&p=f&t=dkhILtLREpbsvQ0C-0)
 
 # Architecture diagram
