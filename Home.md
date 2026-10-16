@@ -12,7 +12,7 @@ Welcome to the polybazaar wiki!
 
 Figma UI/UX mockups, with navigation.
 
-M1 [Figma Prototype Link](https://www.figma.com/proto/SbnEWgpOde1uawQXm2cktu/Polybazaar?node-id=0-1&t=UFsAeA4nrK01HFIv-1)
+M1 [Figma Prototype Link](https://www.figma.com/proto/n2uYvGwZPH1DcGlWzU0j0U/M1?t=hBsnvWR492aclupt-1)
 
 M1 [Figma Link](https://www.figma.com/design/n2uYvGwZPH1DcGlWzU0j0U/M1?m=auto&t=U1ElBwWrih9IaiAg-6)
 
