@@ -17,9 +17,16 @@ M1 [Figma Prototype Link](https://www.figma.com/proto/n2uYvGwZPH1DcGlWzU0j0U/M1?
 M1 [Figma Link](https://www.figma.com/design/n2uYvGwZPH1DcGlWzU0j0U/M1?m=auto&t=U1ElBwWrih9IaiAg-6)
 
 # Architecture diagram
+## M1
 <img width="1522" height="775" alt="image" src="https://github.com/user-attachments/assets/4d059022-fa3a-4a7f-a655-12861f336057" />
 
-Check the [Excalidraw Link](https://excalidraw.com/#json=LRkEUEtiIrestHG_9wN-p,5LOIfBv5C6IkGZEU-9NhMg) for clearer view
+Check the [Excalidraw Link](https://excalidraw.com/#json=LRkEUEtiIrestHG_9wN-p,5LOIfBv5C6IkGZEU-9NhMg) for clearer view.
+
+## M2
+<img width="3132" height="900" alt="image" src="https://github.com/user-attachments/assets/96d369ad-236a-4c9f-b813-831e3e6d6b51" />
+
+Check the [Excalidraw Link](https://excalidraw.com/#json=0ha1BPIQY9dLhJjmXDazF,Hes1Lf7u1MlKJYZFv0JNqQ) for clearer view.
+
 
 # Code Review Process
 
