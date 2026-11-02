@@ -95,8 +95,8 @@ Wednesday 3:30pm
 | 3 | 16.10 |Joshua| Lucas |
 | 4 | 30.10 |Jules| Antoine |
 | 5 | 06.11 |Alex | Joshua |
-| 6 | 13.11 |Adri | Tarek |
-| 7 | 20.11 |Lucas | Jules |
+| 6 | 13.11 |Lucas| Tarek |
+| 7 | 20.11 |Adri | Jules |
 | 8 | 27.11 |Tarek | Alex|
 | 9 | 04.12 |Antoine | Adri|
 | 10| 11.12 |Joshua | Lucas |
