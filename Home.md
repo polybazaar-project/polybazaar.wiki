@@ -23,7 +23,7 @@ M1 [Figma Link](https://www.figma.com/design/n2uYvGwZPH1DcGlWzU0j0U/M1?m=auto&t=
 Check the [Excalidraw Link](https://excalidraw.com/#json=LRkEUEtiIrestHG_9wN-p,5LOIfBv5C6IkGZEU-9NhMg) for clearer view.
 
 ## M2
-<img width="3132" height="900" alt="image" src="https://github.com/user-attachments/assets/96d369ad-236a-4c9f-b813-831e3e6d6b51" />
+<img width="100%" alt="M2 architecture diagram" src="https://raw.githubusercontent.com/wiki/polybazaar-project/polybazaar/images/m2-architecture.png" />
 
 Check the [Excalidraw Link](https://excalidraw.com/#json=8H4GKUnepg1D22ZPZMjyF,8g3q4yzMqU1qplk-Kk8qiw) for clearer view.
 
