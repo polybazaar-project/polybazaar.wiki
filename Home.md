@@ -1,15 +1,20 @@
 Welcome to the polybazaar wiki!
 
 # Table Of Content
-* [Figma](#figma)
-* [Architecture diagram](#architecture-diagram)
+* [M1](#m1)
+  * [Figma](#figma-m1)
+  * [Architecture diagram](#architecture-diagram-m1)
+* [M2](#m2)
+  * [Figma](#figma-m2)
+  * [Architecture diagram](#architecture-diagram-m2)
 * [Code Review Process](#code-review-process)
 * [Naming Conventions](#naming-conventions)
+* [User Feedback](#user-feedback)
 * [Risks & Limitations](#risks-&-limitations)
 * [Planning](#planning)
 
 # M1
-## Figma 
+## Figma M1
 
 Figma UI/UX mockups, with navigation.
 
@@ -17,14 +22,14 @@ M1 [Figma Prototype Link](https://www.figma.com/proto/n2uYvGwZPH1DcGlWzU0j0U/M1?
 
 M1 [Figma Link](https://www.figma.com/design/n2uYvGwZPH1DcGlWzU0j0U/M1?m=auto&t=U1ElBwWrih9IaiAg-6)
 
-## Architecture diagram
+## Architecture diagram M1
 <img width="100%" alt="M1 architecture diagram" src="https://github.com/user-attachments/assets/4d059022-fa3a-4a7f-a655-12861f336057" />
 
 Check the [Excalidraw Link](https://excalidraw.com/#json=LRkEUEtiIrestHG_9wN-p,5LOIfBv5C6IkGZEU-9NhMg) for clearer view.
 
 # M2
-## Figma
-## Architecture diagram
+## Figma M2
+## Architecture diagram M2
 
 <img width="100%" alt="M2 architecture diagram" src="https://raw.githubusercontent.com/wiki/polybazaar-project/polybazaar/images/m2-architecture.png" />
 
@@ -71,6 +76,16 @@ For PR Description :
 * Validation : Checks you ran and their result, and any you could not run. 
 * AI use : Which agent or tool helped and what it did, or "None". 
 
+# User feedback 
+
+How we collect and use feedback from early users of PolyBazaar.
+
+## S5 feedback
+- **Survey:** [link](https://docs.google.com/forms/d/e/1FAIpQLSedx5iVEqN_cCcVkCIGM_4YDNz7vXKWK86hysvMfp199vSpug/viewform?usp=sharing&ouid=102789734235778956168), 5–10 min, covers first impressions, ease of use, bugs, and value
+- All responses go into the [Google sheet](https://docs.google.com/spreadsheets/d/1QUH0d72AlZkyv6OSh0QqOO5GcfP76KaUYCo0Me4trN4/edit?usp=sharing)
+- Most relevant issues will become GitHub issues at the end of the 
+
+
 
 # Risks & Limitations
 
@@ -83,8 +98,11 @@ Manage Google Services credit, agent tokens.
 ## Reporting System 
 Using LLMs to analyse broken item, so the reporting system does not need human review.
 
-# Planning
+# AI Usage 
 ##
+
+
+# Planning
 ## Daily Meetings
 Monday 1pm
 Wednesday 3:30pm 
