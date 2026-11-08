@@ -108,11 +108,6 @@ Manage Google Services credit, agent tokens.
 ### Reporting System 
 Using LLMs to analyse broken item, so the reporting system does not need human review.
 
---- 
-
-# AI Usage 
-Coming soon
-
 ---
 
 # Planning
