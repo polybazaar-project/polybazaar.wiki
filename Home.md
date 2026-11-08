@@ -8,7 +8,8 @@ Welcome to the polybazaar wiki!
 * [Risks & Limitations](#risks-&-limitations)
 * [Planning](#planning)
 
-# Figma 
+# M1
+## Figma 
 
 Figma UI/UX mockups, with navigation.
 
@@ -16,13 +17,15 @@ M1 [Figma Prototype Link](https://www.figma.com/proto/n2uYvGwZPH1DcGlWzU0j0U/M1?
 
 M1 [Figma Link](https://www.figma.com/design/n2uYvGwZPH1DcGlWzU0j0U/M1?m=auto&t=U1ElBwWrih9IaiAg-6)
 
-# Architecture diagram
-## M1
+## Architecture diagram
 <img width="100%" alt="M1 architecture diagram" src="https://github.com/user-attachments/assets/4d059022-fa3a-4a7f-a655-12861f336057" />
 
 Check the [Excalidraw Link](https://excalidraw.com/#json=LRkEUEtiIrestHG_9wN-p,5LOIfBv5C6IkGZEU-9NhMg) for clearer view.
 
-## M2
+# M2
+## Figma
+## Architecture diagram
+
 <img width="100%" alt="M2 architecture diagram" src="https://raw.githubusercontent.com/wiki/polybazaar-project/polybazaar/images/m2-architecture.png" />
 
 Check the [Excalidraw Link](https://excalidraw.com/#json=8H4GKUnepg1D22ZPZMjyF,8g3q4yzMqU1qplk-Kk8qiw) for clearer view.
