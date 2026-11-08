@@ -1,4 +1,4 @@
-Welcome to the polybazaar wiki!
+Welcome to the **PolyBazaar** wiki!
 
 # Table Of Content
 * [M1](#m1)
@@ -13,8 +13,10 @@ Welcome to the polybazaar wiki!
 * [Risks & Limitations](#risks-&-limitations)
 * [Planning](#planning)
 
+---
+
 # M1
-## Figma M1
+### Figma M1
 
 Figma UI/UX mockups, with navigation.
 
@@ -22,19 +24,23 @@ M1 [Figma Prototype Link](https://www.figma.com/proto/n2uYvGwZPH1DcGlWzU0j0U/M1?
 
 M1 [Figma Link](https://www.figma.com/design/n2uYvGwZPH1DcGlWzU0j0U/M1?m=auto&t=U1ElBwWrih9IaiAg-6)
 
-## Architecture diagram M1
+### Architecture diagram M1
 <img width="100%" alt="M1 architecture diagram" src="https://github.com/user-attachments/assets/4d059022-fa3a-4a7f-a655-12861f336057" />
 
 Check the [Excalidraw Link](https://excalidraw.com/#json=LRkEUEtiIrestHG_9wN-p,5LOIfBv5C6IkGZEU-9NhMg) for clearer view.
 
+---
+
 # M2
-## Figma M2
-## Architecture diagram M2
+### Figma M2
+Coming soon
+### Architecture diagram M2
 
 <img width="100%" alt="M2 architecture diagram" src="https://raw.githubusercontent.com/wiki/polybazaar-project/polybazaar/images/m2-architecture.png" />
 
 Check the [Excalidraw Link](https://excalidraw.com/#json=8H4GKUnepg1D22ZPZMjyF,8g3q4yzMqU1qplk-Kk8qiw) for clearer view.
 
+--- 
 
 # Code Review Process
 
@@ -58,12 +64,14 @@ Open a PolyBazaar pull request with the team's conventions, as a draft, with a f
 4. Open a **draft** PR with `gh pr create --draft`. The title is a Conventional Commit, such as `feat(listings): add item form`. Fill in `.github/pull_request_template.md`.
 5. Never claim a check passed unless it ran. Never force-push or merge.
 
+--- 
+
 # Naming Conventions
 
-## Branches
+### Branches
 The structure is: lowercase category prefix (like `feature/` or `fix/`), followed by a short, hyphen-separated description.
 
-## Commit & Pull Request
+### Commit & Pull Request
 
 Both share the same naming conventions:
 
@@ -76,38 +84,43 @@ For PR Description :
 * Validation : Checks you ran and their result, and any you could not run. 
 * AI use : Which agent or tool helped and what it did, or "None". 
 
+--- 
+
 # User feedback 
 
 How we collect and use feedback from early users of PolyBazaar.
 
-## S5 feedback
+### S5 feedback
 - **Survey:** [link](https://docs.google.com/forms/d/e/1FAIpQLSedx5iVEqN_cCcVkCIGM_4YDNz7vXKWK86hysvMfp199vSpug/viewform?usp=sharing&ouid=102789734235778956168), 5–10 min, covers first impressions, ease of use, bugs, and value
-- All responses go into the [Google sheet](https://docs.google.com/spreadsheets/d/1QUH0d72AlZkyv6OSh0QqOO5GcfP76KaUYCo0Me4trN4/edit?usp=sharing)
-- Most relevant issues will become GitHub issues at the end of the 
+- **Results:** Collected into the [Google sheet](https://docs.google.com/spreadsheets/d/1QUH0d72AlZkyv6OSh0QqOO5GcfP76KaUYCo0Me4trN4/edit?usp=sharing)
+- **Follow-up:** The most relevant issues will become GitHub issues at the end of the sprint
 
-
+---
 
 # Risks & Limitations
 
-## Payments
+### Payments
 We want to try to use blockchain for payments, which will come later in the developpment. Else we might use Stripe API.
 
-## Token Limits 
+### Token Limits 
 Manage Google Services credit, agent tokens.
 
-## Reporting System 
+### Reporting System 
 Using LLMs to analyse broken item, so the reporting system does not need human review.
 
-# AI Usage 
-##
+--- 
 
+# AI Usage 
+Coming soon
+
+---
 
 # Planning
 ## Daily Meetings
 Monday 1pm
 Wednesday 3:30pm 
 
-## Scrum Master and Product Owner planning 
+### Scrum Master & Product Owner planning 
 
 | Sprint| Start Date | SM| PO|
 |-------|-----|------|------------|
