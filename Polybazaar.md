@@ -126,7 +126,7 @@ Wednesday 3:30pm
 | 5 | 06.11 |Alex | Joshua |
 | 6 | 13.11 |Lucas| Tarek |
 | 7 | 20.11 |Adri | Jules |
-| 8 | 27.11 |Tarek | Alex|
+| 8 | 27.11 |Tarek | Lucas|
 | 9 | 04.12 |Antoine | Adri|
-| 10| 11.12 |Joshua | Lucas |
+| 10| 11.12 |Joshua | Alex |
 
