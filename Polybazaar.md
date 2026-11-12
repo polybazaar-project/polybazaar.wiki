@@ -36,9 +36,7 @@ Check the [Excalidraw Link](https://excalidraw.com/#json=LRkEUEtiIrestHG_9wN-p,5
 Coming soon
 ### Architecture diagram M2
 
-<img width="100%" alt="M2 architecture diagram" src="https://raw.githubusercontent.com/wiki/polybazaar-project/polybazaar/images/m2-architecture.png" />
-
-Check the [Excalidraw Link](https://excalidraw.com/#json=8H4GKUnepg1D22ZPZMjyF,8g3q4yzMqU1qplk-Kk8qiw) for clearer view.
+<img width="3500" height="700" alt="image" src="https://github.com/user-attachments/assets/94e10330-3626-4daa-9c4c-6109e0c6bc6b" />Check the [Excalidraw Link](https://excalidraw.com/#json=8H4GKUnepg1D22ZPZMjyF,8g3q4yzMqU1qplk-Kk8qiw) for clearer view.
 
 --- 
 
