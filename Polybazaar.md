@@ -25,9 +25,10 @@ M1 [Figma Prototype Link](https://www.figma.com/proto/n2uYvGwZPH1DcGlWzU0j0U/M1?
 M1 [Figma Link](https://www.figma.com/design/n2uYvGwZPH1DcGlWzU0j0U/M1?m=auto&t=U1ElBwWrih9IaiAg-6)
 
 ### Architecture diagram M1
+
 <img width="100%" alt="M1 architecture diagram" src="https://github.com/user-attachments/assets/4d059022-fa3a-4a7f-a655-12861f336057" />
 
-Check the [Excalidraw Link](https://excalidraw.com/#json=LRkEUEtiIrestHG_9wN-p,5LOIfBv5C6IkGZEU-9NhMg) for clearer view.
+Check the [Excalidraw Link](https://excalidraw.com/#json=nJie_6tgm6g8Ju4Rw1wbL,GxwHM9IvNcUFRrGzd2Tx9A) for clearer view.
 
 ---
 
@@ -42,8 +43,7 @@ M2 [Figma Link](https://www.figma.com/design/x4Ov8GOcMBanRtQl7FrSkA/M2?m=auto&t=
 
 ### Architecture diagram M2
 
-<img width="2500" height="700" alt="image" src="https://github.com/user-attachments/assets/7d7c798a-6ba3-49d6-b639-80de78524cde" />
-
+<img width="2500" height="650" alt="image" src="https://github.com/user-attachments/assets/f0208c5e-2a50-4b2e-8314-ef8a657fb2ff" />
 Check the [Excalidraw Link](https://excalidraw.com/#json=PcPmjaRD6t9vXnksWoft8,wVEM3ogARCXJ05P9QIM3Jw) for clearer view.
 
 --- 
