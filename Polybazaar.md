@@ -33,7 +33,13 @@ Check the [Excalidraw Link](https://excalidraw.com/#json=LRkEUEtiIrestHG_9wN-p,5
 
 # M2
 ### Figma M2
-Coming soon
+
+Figma UI/UX mockups, with navigation.
+
+M2 [Figma Prototype Link](https://www.figma.com/proto/x4Ov8GOcMBanRtQl7FrSkA/M2?node-id=0-1&t=FrmBMwmjq9YrS9rc-1)
+
+M2 [Figma Link](https://www.figma.com/design/x4Ov8GOcMBanRtQl7FrSkA/M2?m=auto&t=5xJutdZ05A0lpDZe-6)
+
 ### Architecture diagram M2
 
 <img width="2400" height="700" alt="image" src="https://github.com/user-attachments/assets/7d7c798a-6ba3-49d6-b639-80de78524cde" />
@@ -91,9 +97,12 @@ For PR Description :
 How we collect and use feedback from early users of PolyBazaar.
 
 ### S5 feedback
+For now no feedback could be collected, some features still needed wiring, will start collecting in S6 !
+
 - **Survey:** [link](https://docs.google.com/forms/d/e/1FAIpQLSedx5iVEqN_cCcVkCIGM_4YDNz7vXKWK86hysvMfp199vSpug/viewform?usp=sharing&ouid=102789734235778956168), 5–10 min, covers first impressions, ease of use, bugs, and value
 - **Results:** Collected into the [Google sheet](https://docs.google.com/spreadsheets/d/1QUH0d72AlZkyv6OSh0QqOO5GcfP76KaUYCo0Me4trN4/edit?usp=sharing)
 - **Follow-up:** The most relevant issues will become GitHub issues at the end of the sprint
+
 
 ---
 
