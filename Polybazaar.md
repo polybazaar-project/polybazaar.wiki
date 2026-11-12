@@ -36,7 +36,9 @@ Check the [Excalidraw Link](https://excalidraw.com/#json=LRkEUEtiIrestHG_9wN-p,5
 Coming soon
 ### Architecture diagram M2
 
-<img width="3500" height="700" alt="image" src="https://github.com/user-attachments/assets/94e10330-3626-4daa-9c4c-6109e0c6bc6b" />Check the [Excalidraw Link](https://excalidraw.com/#json=8H4GKUnepg1D22ZPZMjyF,8g3q4yzMqU1qplk-Kk8qiw) for clearer view.
+<img width="2400" height="700" alt="image" src="https://github.com/user-attachments/assets/7d7c798a-6ba3-49d6-b639-80de78524cde" />
+
+Check the [Excalidraw Link](https://excalidraw.com/#json=PcPmjaRD6t9vXnksWoft8,wVEM3ogARCXJ05P9QIM3Jw) for clearer view.
 
 --- 
 
