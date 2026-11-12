@@ -42,7 +42,7 @@ M2 [Figma Link](https://www.figma.com/design/x4Ov8GOcMBanRtQl7FrSkA/M2?m=auto&t=
 
 ### Architecture diagram M2
 
-<img width="2400" height="700" alt="image" src="https://github.com/user-attachments/assets/7d7c798a-6ba3-49d6-b639-80de78524cde" />
+<img width="2500" height="700" alt="image" src="https://github.com/user-attachments/assets/7d7c798a-6ba3-49d6-b639-80de78524cde" />
 
 Check the [Excalidraw Link](https://excalidraw.com/#json=PcPmjaRD6t9vXnksWoft8,wVEM3ogARCXJ05P9QIM3Jw) for clearer view.
 
