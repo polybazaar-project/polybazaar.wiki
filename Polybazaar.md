@@ -5,7 +5,7 @@ PolyBazaar is a peer-to-peer marketplace where EPFL students rent out items and 
 ## Start here
 * [Contributing: your first PR](Contributing): from a fresh clone to a merged pull request.
 * [Agentic workflow](Agentic-workflow): how we build with AI agents, what they read, and the checks every change passes.
-* [Design decisions](Design-decisions): choices that may look unusual, and why we made them.
+* [Design decisions](Design-decisions): the main design choices, and why we made them.
 
 ## Milestones
 * [M1: Figma and architecture](M1-Figma-and-architecture)
