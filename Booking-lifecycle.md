@@ -1,4 +1,3 @@
-<!-- Co-authored-by: Claude Code (Claude Opus 5.5) -->
 # Booking lifecycle
 
 A booking is a renter's request for some days of a listing. The days don't need to follow each other. This page explains the states a booking goes through, who can move it, and which checks the security rules enforce on the server (the app checks the same things, but the rules are what a modified client can't skip).
@@ -16,7 +15,9 @@ A booking is a renter's request for some days of a listing. The days don't need 
 | `BookingRequestViewModel` | `booking/viewmodel` | The renter picks days and sends the request. |
 | `BookingViewModel` | `booking/viewmodel` | The renter's bookings. |
 | `ReceivedRequestsViewModel` | `booking/viewmodel` | The lender's received requests: accept or decline. |
-| `EscrowPaymentViewModel` | `booking/viewmodel` | Paying a USDC booking into the escrow. |
+| `EscrowPaymentViewModel`, `EscrowPayCard` | `booking/` | The renter's **Pay** card: paying a USDC booking into the escrow. |
+| `EscrowSettleViewModel`, `EscrowSettleCard` | `booking/` | The answers on a funded USDC booking, from My bookings and the received requests. |
+| `EscrowSyncRepository`, `EscrowConfig` | `booking/model` | Calls the `syncEscrow` Cloud Function; where the escrow is deployed. |
 | `bookings/{bookingId}` in `firestore.rules` | | The server-side checks. |
 
 ## The states
@@ -101,7 +102,9 @@ Only the two parties can read a booking.
 
 ## Paying in USDC
 
-A booking can be paid in cash (default, settled outside the app) or in USDC through the `RentalEscrow` contract (`contracts/`). The `payment` field mirrors the escrow and is written **only** by the `syncEscrow` Cloud Function after reading the chain. More in the glossary of [ARCHITECTURE.md](https://github.com/polybazaar-project/polybazaar/blob/main/ARCHITECTURE.md#glossary) and in `contracts/README.md`.
+A booking can be paid in cash (default, settled outside the app) or in USDC through the `RentalEscrow` contract (`contracts/`). The renter picks USDC on the request screen, and pays from the **Pay** card once the lender accepts. The `payment` field mirrors the escrow and is written **only** by the `syncEscrow` Cloud Function after reading the chain.
+
+For the wallet, paying, settling and disputes, see [USDC escrow and wallet](USDC-escrow-and-wallet).
 
 ## Notifications
 
@@ -112,4 +115,4 @@ Request, accept, decline, cancel and withdraw each send a push notification to t
 - A new transition needs: the repository method, the rule in `firestore.rules`, tests in `rules-tests/firestore.test.js`, and possibly a case in `functions/src/booking.js` for its notification.
 - Rules are deployed by hand; see [Firestore and Storage rules](Firestore-and-Storage-rules).
 
-Related PRs and issues: #26, #310 (requests and days), #398 (decline), #399 (booked days), #400 (withdraw), #448 (confirmation journal), #32 (damage), #554–#561 (USDC escrow).
+Related PRs and issues: #26, #310 (requests and days), #398 (decline), #399 (booked days), #400 (withdraw), #448 (confirmation journal), #32 (damage), #554–#561 (USDC escrow), #704–#715 (paying and settling from the app).
