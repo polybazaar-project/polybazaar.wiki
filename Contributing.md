@@ -21,7 +21,7 @@ Follow **Setup and run** in the [README](https://github.com/polybazaar-project/p
 - [`ARCHITECTURE.md`](https://github.com/polybazaar-project/polybazaar/blob/main/ARCHITECTURE.md): the packages, the data, the offline mechanisms and a glossary. Read **Overview** and **Code map** first.
 - [`AGENTS.md`](https://github.com/polybazaar-project/polybazaar/blob/main/AGENTS.md): the rules every change follows, for humans as well as agents.
 - **How the hard parts work** on the [wiki home](Polybazaar): read the page for the part of the app you're about to change.
-- [Design decisions](Design-decisions): why some things are built in a way that may look odd.
+- [Design decisions](Design-decisions): the main design choices and the reasons behind them.
 
 The app in one line per layer: **`ui/`** composables → **`viewmodel/`** state and actions → **`model/`** repository interfaces → their Firebase implementations. ViewModels never import Firebase. `MainActivity` builds the repositories by hand (no DI framework) and `AppNavHost` connects the screens.
 
