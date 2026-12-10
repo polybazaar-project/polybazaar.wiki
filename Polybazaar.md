@@ -2,8 +2,6 @@ Welcome to the **PolyBazaar** wiki!
 
 PolyBazaar is a peer-to-peer marketplace where EPFL students rent out items and offer skills. This wiki is for anyone joining the project, human or agent: how the team works, and how the trickiest parts of the app work. For the code map, the data and the wiring, start with [ARCHITECTURE.md](https://github.com/polybazaar-project/polybazaar/blob/main/ARCHITECTURE.md); for setup and commands, the [README](https://github.com/polybazaar-project/polybazaar#readme); for the rules every contributor and agent follows, [AGENTS.md](https://github.com/polybazaar-project/polybazaar/blob/main/AGENTS.md).
 
-The sidebar on every page lists the same links.
-
 ## Milestones
 * [M1: Figma and architecture](M1-Figma-and-architecture)
 * [M2: Figma and architecture](M2-Figma-and-architecture)
