@@ -4,7 +4,7 @@ APK: the M3 APK is published under [Releases](https://github.com/polybazaar-proj
 
 Figma UI/UX mockups of every screen, which drive development.
 
-M3 [Figma Link](https://www.figma.com/design/5WyEFDFshZLuh7it68GgN3/M3)
+M3 [Figma Link](https://www.figma.com/proto/5WyEFDFshZLuh7it68GgN3/M3)
 
 ### Architecture diagram M3
 
