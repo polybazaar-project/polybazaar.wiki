@@ -28,8 +28,6 @@ M1 [Figma Link](https://www.figma.com/design/n2uYvGwZPH1DcGlWzU0j0U/M1?m=auto&t=
 
 <img width="100%" alt="M1 architecture diagram" src="https://github.com/user-attachments/assets/4d059022-fa3a-4a7f-a655-12861f336057" />
 
-Check the [Excalidraw Link](https://excalidraw.com/#json=nJie_6tgm6g8Ju4Rw1wbL,GxwHM9IvNcUFRrGzd2Tx9A) for clearer view.
-
 ---
 
 # M2
