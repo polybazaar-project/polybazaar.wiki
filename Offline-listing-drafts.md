@@ -3,7 +3,7 @@
 
 A lender can create, edit, pause, resume and delete a listing with no connection. Firestore queues plain writes on its own, but it can't hold photos (they go to Storage) and it can't tell whether an offline edit is still safe to apply later. So the app keeps that work on the device itself, in an outbox, and sends it once the connection is back.
 
-[← Back to the wiki home](Polybazaar)
+[← Back to the wiki home](Home)
 
 ## The classes involved
 

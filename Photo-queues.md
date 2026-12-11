@@ -3,7 +3,7 @@
 
 Photos are the one thing Firestore's offline cache can't help with: they go to Cloud Storage, which needs a connection, and a Storage upload is not queued for later. So every place where a user can take a photo offline keeps a copy on the device until it is uploaded. This page covers the two queues for **chat photos** and **listing photos**.
 
-[← Back to the wiki home](Polybazaar)
+[← Back to the wiki home](Home)
 
 ## Shared rules
 

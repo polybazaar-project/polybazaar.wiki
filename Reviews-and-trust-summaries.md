@@ -2,7 +2,7 @@
 
 After a booking, the renter and the lender rate each other: 1 to 5 stars and an optional comment. A review stays **hidden** until the other party has reviewed back, or for 7 days, so nobody writes theirs in reaction to the other's. Each user's profile shows their average rating **as a lender** and **as a renter**, kept by Cloud Functions in a "trust summary".
 
-[← Back to the wiki home](Polybazaar)
+[← Back to the wiki home](Home)
 
 ## The classes involved
 

@@ -2,7 +2,7 @@
 
 A user can **block** another user, which stops all new contact between them in both directions, and **report** them to the moderators. Both are in the ⋮ menu on another user's profile and in a conversation.
 
-[← Back to the wiki home](Polybazaar)
+[← Back to the wiki home](Home)
 
 ## The classes involved
 

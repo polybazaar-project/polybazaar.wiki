@@ -2,7 +2,7 @@
 
 A booking is a renter's request for some days of a listing. The days don't need to follow each other. This page explains the states a booking goes through, who can move it, and which checks the security rules enforce on the server (the app checks the same things, but the rules are what a modified client can't skip).
 
-[← Back to the wiki home](Polybazaar)
+[← Back to the wiki home](Home)
 
 ## Classes involved
 

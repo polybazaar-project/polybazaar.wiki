@@ -3,7 +3,7 @@
 
 The app talks to Firestore and Storage directly from the phone, with no server in between. So the security rules are the only thing standing between a modified client and the data: **every check that matters is done twice**, once in the app (for a nice error message) and once in the rules (so it can't be skipped).
 
-[← Back to the wiki home](Polybazaar)
+[← Back to the wiki home](Home)
 
 ## Files
 

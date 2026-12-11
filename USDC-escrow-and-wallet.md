@@ -2,7 +2,7 @@
 
 A booking can be paid in **cash** (the default, settled outside the app) or in **USDC** through the `RentalEscrow` smart contract on Arc testnet. With USDC, the renter's money waits in the escrow during the rental and only goes to the lender, or back to the renter, once they agree or an admin decides. The app never holds a private key: every payment is signed in the user's own wallet app (MetaMask, etc.) through WalletConnect.
 
-[← Back to the wiki home](Polybazaar)
+[← Back to the wiki home](Home)
 
 ## The pieces
 

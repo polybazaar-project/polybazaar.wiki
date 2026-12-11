@@ -3,7 +3,7 @@
 
 Users get a push notification for a new message or photo, and for every booking request, accept, decline, cancel and withdrawal. Admins are also notified of USDC escrow disputes. The phone never sends notifications to another phone: it writes to Firestore, a **Cloud Function** reacts to the write, and **Firebase Cloud Messaging (FCM)** delivers the push.
 
-[← Back to the wiki home](Polybazaar)
+[← Back to the wiki home](Home)
 
 ## The flow
 

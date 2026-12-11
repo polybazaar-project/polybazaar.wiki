@@ -2,7 +2,7 @@
 
 The main design choices in PolyBazaar, and why we made them. The short list is in **Decisions** in [ARCHITECTURE.md](https://github.com/polybazaar-project/polybazaar/blob/main/ARCHITECTURE.md#decisions); this page explains the reasoning. Read the reason before changing one of them.
 
-[← Back to the wiki home](Polybazaar)
+[← Back to the wiki home](Home)
 
 ## Architecture
 

@@ -2,7 +2,7 @@
 
 How PolyBazaar is built with AI coding agents: what the agent reads, what it does, what a human does, and the checks every change passes, whoever wrote it. Most PRs are written with help from **Claude Code (Claude Opus 5.5)**; some files were also written with GitHub Copilot.
 
-[← Back to the wiki home](Polybazaar)
+[← Back to the wiki home](Home)
 
 ## The pipeline
 
