@@ -57,27 +57,25 @@ We collected **7 responses** between 16 and 19 Nov 2026.
  
 **High priority**
  
-* Tell users to check their spam folder after sign-up, and look into why the email lands in spam (sender domain, SPF/DKIM).
-* Add browse filters for price (max per day), category and distance, and sorting by cheapest or nearest.
-* Rename "Refund value" to "Deposit" and add a short explanation.
-* Add user reviews and a rating after a rental, shown on the profile.
+* Tell users to check their spam folder after sign-up, and look into why the email lands in spam (sender domain, SPF/DKIM). **TODO**
+* Add browse filters for price (max per day), category and distance, and sorting by cheapest or nearest. **Done**
+* "Refund value" add a short explanation. **Done**
+* Add user reviews and a rating after a rental, shown on the profile. **Done**
  
 **Medium priority**
- 
-* Add an "Item condition" field to the listing form and the listing page.
-* Show the approximate location or distance on listings.
-* Make the "Edit listing" option easier to find.
-* Find out why saving a listing or the profile is slow.
-* Show profile stats: member since and number of rentals.
+
+* Show the approximate location or distance on listings. **Done**
+* Make the "Edit listing" option easier to find. **Done**
+* Find out why saving a listing or the profile is slow. **Done**
+* In-app chat between users. **Done**
+* Tell users to check their spam folder after sign-up, and look into why the email lands in spam (sender domain, SPF/DKIM). **TODO**
+* Add an "Item condition" field to the listing form and the listing page. **TODO**
  
 **Low priority**
  
-* Make the categories more precise, including a split between items and services.
-* Add an availability calendar and date range selection.
-* Make the toolbox bigger and listings easier to read.
- 
-**Later**
- 
-* In-app chat between users.
-* Recommended listings.
+* Make the categories more precise, including a split between items and services. **Done**
+* Add an availability calendar and date range selection. **Done**
+* Make the toolbox bigger and listings easier to read. **Done**
+* In-app chat between users. **Done**
+* Recommended listings. **TODO**
  
